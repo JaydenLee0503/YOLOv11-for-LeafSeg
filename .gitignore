@@ -1,0 +1,9 @@
+data.zip
+tmp_current_overlay.jpg
+tmp_patched_overlay.jpg
+yolo-data
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
